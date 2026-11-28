@@ -1,4 +1,4 @@
-// diff-speed-01-run-20261126: the harness driver.
+// diff-speed-01-run-20261126 v2: the harness driver.
 //
 // The harness runs `node /bot/main.ts` (Node 22). It reads every case from
 // /input/cases.json (a JSON array of { id, input }), answers each one alone
